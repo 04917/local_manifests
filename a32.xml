@@ -7,9 +7,13 @@
      <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" remote="github" revision="lineage-24.0"/>
     <!-- <project path="hardware/samsung/nfc" name="LineageOS/android_hardware_samsung_nfc" remote="github" revision="lineage-23.2"/>-->
      <project path="kernel/samsung/mt6768" name="04917/android_kernel_samsung_mt6768" remote="github" revision="starlight-17-ex"/>
-	<project path="vendor/samsung/a32" name="04917/android_vendor_samsung_a32" remote="github" revision="starlight-17-ex"/>
-     <project path="vendor/samsung/mt6768-common" name="04917/android_vendor_samsung_mt6768-common" remote="github" revision="starlight-17-ex"/>
-     <project path="device/samsung/mt6768-common" name="04917/android_device_samsung_mt6768-common" remote="github" revision="starlight-17-ex"/>
+	<project path="vendor/samsung/a32" name="04917/android_vendor_samsung_a32" remote="github" revision="starlight-17-ex-dolbydms"/>
+     <project path="vendor/samsung/mt6768-common" name="04917/android_vendor_samsung_mt6768-common" remote="github" revision="starlight-17-ex-dolbydms"/>
+     <project path="device/samsung/mt6768-common" name="04917/android_device_samsung_mt6768-common" remote="github" revision="starlight-17-ex-dolbydms"/>
+
+     <!-- Dolby Atmos (64-bit SW-DAP DMS + BakeliteDolby) -->
+     <project path="hardware/dolby" name="Ghosuto/hardware_dolby" remote="github" revision="16"/>
+     <project path="packages/apps/BakeliteDolby" name="04917/packages_apps_BakeliteDolby" remote="github" revision="main"/>
        
      <!--Bholte (Run cd packages/apps/PhhIms && git submodule update -init -recursive)-->
      <project path="packages/apps/PhhIms" name="04917/packages_apps_PhhIms" remote="github" revision="main"/>
