@@ -14,6 +14,11 @@
      <!-- Dolby Atmos (Samsung Stock DAX3 + Companion DynamicsProcessing EQ) -->
      <project path="packages/apps/BakeliteDolby" name="04917/packages_apps_BakeliteDolby" remote="github" revision="main"/>
        
-     <!--Bholte (Run cd packages/apps/PhhIms && git submodule update -init -recursive)-->
-     <project path="packages/apps/PhhIms" name="04917/packages_apps_PhhIms" remote="github" revision="main"/>
+     <!-- IMS (krazey ImsStack + ImsMedia + CarrierSettings) -->
+     <remove-project path="packages/modules/ImsStack" optional="true" />
+     <remove-project path="packages/modules/ImsMedia" optional="true" />
+     <remove-project path="packages/apps/CarrierSettings" optional="true" />
+     <project path="packages/modules/ImsStack" name="krazey/ImsStack" remote="github" revision="main" />
+     <project path="packages/modules/ImsMedia" name="krazey/ImsMedia" remote="github" revision="main" />
+     <project path="packages/apps/CarrierSettings" name="krazey/CarrierSettings" remote="github" revision="main" />
 </manifest>
