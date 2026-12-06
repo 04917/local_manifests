@@ -12,7 +12,7 @@
      <project path="device/samsung/mt6768-common" name="04917/android_device_samsung_mt6768-common" remote="github" revision="starlight-17-ex-dolbydms"/>
 
      <!-- Dolby Atmos (64-bit SW-DAP DMS + BakeliteDolby) -->
-     <project path="hardware/dolby" name="Ghosuto/hardware_dolby" remote="github" revision="16"/>
+     <project path="hardware/dolby" name="04917/hardware_dolby" remote="github" revision="17"/>
      <project path="packages/apps/BakeliteDolby" name="04917/packages_apps_BakeliteDolby" remote="github" revision="main"/>
        
      <!--Bholte (Run cd packages/apps/PhhIms && git submodule update -init -recursive)-->
