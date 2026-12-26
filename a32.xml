@@ -11,6 +11,6 @@
      <project path="vendor/samsung/mt6768-common" name="04917/android_vendor_samsung_mt6768-common" remote="github" revision="pos-17q2-ex"/>
      <project path="device/samsung/mt6768-common" name="04917/android_device_samsung_mt6768-common" remote="github" revision="pos-17q2-ex"/>
        
-     <!-- PhhIms (Run: cd packages/apps/PhhIms && git submodule update --init --recursive) -->
+     <!-- PhhIms (init submodules in packages/apps/PhhIms after sync) -->
      <project path="packages/apps/PhhIms" name="04917/ims" remote="github" revision="main" />
 </manifest>
