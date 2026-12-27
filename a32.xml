@@ -13,4 +13,7 @@
        
      <!-- PhhIms (init submodules in packages/apps/PhhIms after sync) -->
      <project path="packages/apps/PhhIms" name="04917/ims" remote="github" revision="main" />
+
+     <!-- Dolby Atmos (DMS) -->
+     <project path="hardware/dolby" name="swiitch-OFF-Lab/hardware_dolby" remote="github" revision="DolbyManager" />
 </manifest>
