@@ -15,4 +15,7 @@
 
     <!-- Dolby Atmos (DMS HIDL + LunarisDolby) -->
     <project path="hardware/dolby" name="crdroidandroid/android_hardware_dolby" remote="github" revision="17.0" />
+
+    <!-- Open-source Samsung Seamless / Scalable Codec (SSC) -->
+    <project path="external/ssc" name="armaltheus/android_external_ssc" remote="github" revision="cr17.2-ex" />
 </manifest>
